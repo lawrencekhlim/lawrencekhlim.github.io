@@ -1,7 +1,7 @@
 import React from 'react';
 import publications from '../data/publications';
 
-const selectedIds = ['tricycle-2025', 'hyperion-2026', 'private-llm-tutorial-vldb-2026', 'heir-2025', 'quicker-2024'];
+const selectedIds = ['vayu-2026', 'tricycle-2025', 'hyperion-2026', 'private-llm-tutorial-vldb-2026', 'heir-2025', 'quicker-2024'];
 
 export default function Publications({ showAll = false }) {
   const papers = showAll ? publications : selectedIds.map(id => publications.find(p => p.id === id));

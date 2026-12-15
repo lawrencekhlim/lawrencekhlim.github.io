@@ -1,5 +1,14 @@
 const publications = [
     {
+      id: "vayu-2026",
+      title: "Vayu: Efficient Privacy-Preserving Text Generation with KV Cache",
+      authors: "Lawrence Lim, Sohaib, Vikas Kalagi, Divyakant Agrawal, Amr El Abbadi",
+      venue: "Cryptology ePrint Archive",
+      year: "2026",
+      abstract: "Fully homomorphic encryption enables large language model (LLM) inference over encrypted inputs, but efficient autoregressive token generation remains a major challenge. We present Vayu, a system for privacy-preserving LLM inference with autoregressive token generation. Vayu extends Tricycle's prefill with an encrypted key-value (KV) cache, supporting initialization during prefill and efficient updates during decode. We propose hybrid matrix multiplication algorithms that operate directly on the cache's packed layout, improving ciphertext slot utilization and reducing expensive operations during decode. We implement Vayu for GPT-2 and Llama 3-8B, including encrypted token sampling for end-to-end generation. On a single NVIDIA RTX PRO 6000 with 128-token prompts, Vayu achieves end-to-end prefill and decode latencies of 19.6 s and 1.595 s for GPT-2, and 614.4 s and 6.1 s for Llama 3-8B, respectively.",
+      link: "https://eprint.iacr.org/2026/3266"
+    },
+    {
       id: "tricycle-2025",
       title: "Tricycle: Private Transformer Inference with Tricyclic Encodings",
       authors: "Lawrence Lim, Vikas Kalagi, Julia Novick, Jiaming Liu, Divyakant Agrawal, Amr El Abbadi",
