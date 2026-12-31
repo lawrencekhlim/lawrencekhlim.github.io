@@ -1,7 +1,8 @@
 import React from 'react';
 
 const news = [
-  ['Dec 2026', <>Shared <a href="#vayu-2026">Vayu: Efficient Privacy-Preserving Text Generation with KV Cache</a>.</>],
+  ['Dec 2026', <>Shared <a href="#optimal-matmul-2026">Homomorphic Ciphertext–Ciphertext Matrix Multiplications with Optimal Asymptotic Key-Switching Complexity</a> as a preprint.</>],
+  ['Dec 2026', <>Shared <a href="#vayu-2026">Vayu: Efficient Privacy-Preserving Text Generation with KV Cache</a> as a preprint.</>],
   ['Nov 2026', <>Presented <a href="#tricycle-2025">Tricycle: Private Transformer Inference with Tricyclic Encodings</a> at <strong>CCS 2026</strong>.</>],
   ['Oct 2026', <>I started work at <strong>JP Morgan Chase</strong> as a Lead Security Engineer, VP.</>],
   ['Sep 2026', <>Our paper <a href="#tricycle-2025">Tricycle: Private Transformer Inference with Tricyclic Encodings</a> was accepted to <strong>CCS 2026</strong>!</>],
