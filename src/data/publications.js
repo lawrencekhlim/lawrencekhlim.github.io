@@ -41,6 +41,15 @@ const publications = [
       authors: "Lawrence Lim, Divyakant Agrawal, Amr El Abbadi",
       venue: "Very Large Databases (VLDB)",
       year: "2026",
+      citation: {
+        journal_title: "Proceedings of the VLDB Endowment",
+        volume: "19",
+        issue: "12",
+        firstpage: "4927",
+        lastpage: "4931",
+        doi: "10.14778/3827998.3828152",
+        issn: "2150-8097"
+      },
       abstract: "This tutorial introduces the emerging research area of private large language model (LLM) inference using Fully Homomorphic Encryption (FHE). It covers the basics of homomorphic encryption, key architectural details of transformer-based LLMs, and existing techniques for enabling end-to-end encrypted LLM inference. Finally, the tutorial concludes with open research questions and future directions in this rapidly evolving field.",
       link: "https://www.vldb.org/pvldb/vol19/p4927-lim.pdf"
     },

@@ -21,6 +21,7 @@ for (const [id, slug] of hosted) {
 <meta name="citation_title" content="${escape(p.title)}">
 ${p.authors.split(', ').map(name => `<meta name="citation_author" content="${escape(name)}">`).join('\n')}
 <meta name="citation_publication_date" content="${p.year}">
+${Object.entries(p.citation || {}).map(([field, value]) => `<meta name="citation_${field}" content="${escape(value)}">`).join('\n')}
 <meta name="citation_pdf_url" content="${url}paper.pdf">
 </head><body><main><h1>${escape(p.title)}</h1><p>${escape(p.authors)}</p><p>${escape(p.venue)} · ${p.year}</p>
 <h2>Abstract</h2><p>${escape(p.abstract)}</p><p><a href="paper.pdf">Read PDF</a> · <a href="${escape(p.link)}">Original publication</a></p></main></body></html>`);
