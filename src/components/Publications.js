@@ -18,6 +18,5 @@ export default function Publications({ showAll = false }) {
         <div className="paper-actions"><a href={pub.link}>Paper <span aria-hidden="true">↗</span></a><details><summary>Abstract</summary><p>{pub.abstract}</p></details></div>
       </article>)}
     </div>
-    <a className="text-button" href="/publications/">Complete publication catalog</a>
   </section>;
 }
