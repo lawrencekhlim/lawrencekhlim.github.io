@@ -32,8 +32,12 @@ export default function App() {
     <Header />
     <div className={showResume ? 'resume-layout' : 'page-layout'}>
       {!showResume && <Profile />}
-      <main id="main">{showResume ? <Resume /> : showPublications ? <Publications showAll /> : <><About /><News /><Publications />{/* <Experience /> */}</>}</main>
+      <main id="main">
+        <div hidden={showResume || showPublications}><About /><News /><Publications /></div>
+        <Publications showAll hidden={showResume || !showPublications} />
+        {showResume && <Resume />}
+      </main>
     </div>
-    <footer className="site-footer">© 2026 Lawrence Lim</footer>
+    <footer className="site-footer">© 2027 Lawrence Lim</footer>
   </>;
 }
