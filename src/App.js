@@ -9,12 +9,14 @@ import Resume from './components/Resume';
 import publications from './data/publications';
 
 export default function App() {
-  const [hash, setHash] = useState(window.location.hash);
+  // Match the build-time homepage during hydration, then apply hash navigation.
+  const [hash, setHash] = useState('');
   const paperId = hash.slice(1);
   const showResume = hash === '#resume';
   const showPublications = hash === '#publications' || publications.some(p => p.id === paperId);
   useEffect(() => {
     const navigate = () => setHash(window.location.hash);
+    navigate();
     window.addEventListener('hashchange', navigate);
     return () => window.removeEventListener('hashchange', navigate);
   }, []);
