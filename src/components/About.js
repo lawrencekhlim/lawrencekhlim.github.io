@@ -19,7 +19,7 @@ export function Profile() {
 }
 export default function About() {
   return <section id="about" className="introduction">
-    <h1>Hi, I’m Lawrence</h1>
+    <h1>Hi, I’m Lawrence Lim</h1>
     <p>I recently completed my Ph.D. in Computer Science at UC Santa Barbara, where I was advised by Professors Divyakant Agrawal and Amr El Abbadi, and I currently work at JPMorgan Chase as a Lead Security Engineer, VP.</p>
     <p>My research focuses on <strong>security and privacy for large language models</strong>. I use <strong>homomorphic encryption</strong> to build systems that run inference on encrypted data, bringing private AI closer to practical use.</p>
     <p>My work also spans compilers, databases, and human-computer interaction. I’ve interned at Google and Oracle, and presented my research at conferences (PETS 2024, Socal DB Day 2025, EDBT 2026, ACL 2026, VLDB 2026, CCS 2026).</p>
